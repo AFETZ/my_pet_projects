@@ -1,0 +1,24 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">IoT pet projects cover</title>
+  <desc id="desc">Portfolio cover for STM32, sensors, MQTT, and IoT cloud projects.</desc>
+  <rect width="1200" height="360" rx="24" fill="#102018"/>
+  <rect x="44" y="44" width="1112" height="272" rx="20" fill="#173923"/>
+  <g stroke="#6db193" stroke-width="3" opacity=".55">
+    <path d="M180 230h180M360 230v-72h146M506 158v72h154M660 230h170M830 230v-72h150"/>
+    <path d="M360 230v56M660 230v56M830 230v56"/>
+  </g>
+  <g fill="#e6f4ec" stroke="#69c08f" stroke-width="5">
+    <rect x="120" y="190" width="120" height="80" rx="16"/>
+    <rect x="466" y="118" width="80" height="80" rx="16"/>
+    <rect x="620" y="190" width="80" height="80" rx="16"/>
+    <rect x="940" y="118" width="80" height="80" rx="16"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="86" y="105" fill="#ffffff" font-size="44" font-weight="700">IoT Pet Projects</text>
+    <text x="88" y="145" fill="#b7d7c5" font-size="22">STM32, Mbed OS, ESP8266, MQTT and cloud automation cases</text>
+    <text x="126" y="239" fill="#173923" font-size="18" font-weight="700">STM32</text>
+    <text x="478" y="168" fill="#173923" font-size="17" font-weight="700">MQTT</text>
+    <text x="638" y="239" fill="#173923" font-size="17" font-weight="700">Cloud</text>
+    <text x="952" y="168" fill="#173923" font-size="17" font-weight="700">ESP8266</text>
+  </g>
+</svg>

@@ -1,6 +1,10 @@
 # IoT Pet Projects
 
 <p align="center">
+  <img src="docs/assets/cover.svg" alt="IoT pet projects cover" width="100%">
+</p>
+
+<p align="center">
   <b>Портфолио учебных IoT и embedded-кейсов: STM32, Mbed OS, ESP8266, MQTT, Rightech IoT Cloud.</b>
 </p>
 

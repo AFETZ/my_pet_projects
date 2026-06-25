@@ -1,5 +1,7 @@
 * text=auto eol=lf
 
+*.md text eol=lf
+*.svg text eol=lf
 *.bin binary
 *.docx binary
 *.pdf binary
